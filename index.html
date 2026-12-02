@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="background">
+        <div id="header">
+            <h1 style="margin: 0; font-size: 60px;">My Task Tracker</h1>
+            <h2 style="margin: 0; font-size: 30px;">Track your tasks and stay organized!</h2>
+        </div>
+        <div id="inputContainer">
+            <input id="InputTask" type="text" placeholder="Add a new task...">
+            <button id="addbtn">Add Task</button>
+        </div>
+        <div id="filters">
+            <button class="filterbtn" id="allbtn">All</button>
+            <button class="filterbtn" id="compbtn">Completed</button>
+            <button class="filterbtn" id="pendbtn">Pending</button>
+        </div>
+        <div id="taskContainer">
+            <ul style="margin: 0; font-size: 30px;" id="taskList"></ul>
+        </div>
+    </div>
+<script src="script.js"></script>
+</body>
+</html>
